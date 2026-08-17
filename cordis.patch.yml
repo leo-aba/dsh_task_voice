@@ -1,0 +1,11 @@
+# dsh-task-voice — 语音提示插件：任务完成（turn/end）与需要授权（approval/asked）时
+# 通过 Windows TTS 播报。默认配置见 lib/index.js 的 DEFAULT_CONFIG；
+# 如需覆盖，可在 profile 的 cordis.patch.yml 里按 id 覆盖 config，例如：
+#
+#   - id: task-voice
+#     config:
+#       voice: "Microsoft Huihui Desktop"
+#       beep: false
+- insert:
+    - id: task-voice
+      name: dsh-task-voice

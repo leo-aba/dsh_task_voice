@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+# 本地个人录音/示例音频（默认不入库，如需发布请自行决定）
+voice/
